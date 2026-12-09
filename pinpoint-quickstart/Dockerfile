@@ -1,4 +1,5 @@
-FROM tomcat:8-jre8
+#FROM tomcat:8-jre8
+FROM tomcat:9.0-jdk17
 
 COPY /build/pinpoint-quickstart-testapp.war quickstart.war
 
